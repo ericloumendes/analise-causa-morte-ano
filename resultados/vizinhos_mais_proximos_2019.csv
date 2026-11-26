@@ -1,0 +1,176 @@
+pais,vizinho_1,vizinho_2,vizinho_3,vizinho_4,vizinho_5,dist_1,dist_2,dist_3,dist_4,dist_5,sobreposicao_cosseno
+Afghanistan,Yemen,Syria,Libya,Iraq,Sudan,3.398,4.959,5.696,5.868,6.07,0.8
+Albania,Bulgaria,Greece,North Macedonia,Lebanon,Serbia,1.97,2.478,2.5,2.536,2.639,0.8
+Algeria,Morocco,Tunisia,Iran,Kuwait,Jordan,1.492,1.58,1.696,2.381,2.614,1.0
+Angola,Guinea-Bissau,Congo,Malawi,Uganda,Rwanda,1.697,1.809,1.863,1.98,1.983,1.0
+Argentina,Uruguay,Portugal,Cuba,Malaysia,United States,2.212,2.293,2.436,2.511,2.534,0.6
+Armenia,Hungary,Romania,Georgia,Slovakia,Croatia,2.227,2.267,2.346,2.379,2.642,1.0
+Australia,Canada,New Zealand,Netherlands,Switzerland,Sweden,1.085,1.237,1.265,1.27,1.526,1.0
+Austria,Germany,Switzerland,Luxembourg,Croatia,Australia,1.302,1.469,1.779,1.909,1.974,1.0
+Azerbaijan,Georgia,Tajikistan,Romania,Turkmenistan,Armenia,2.699,2.829,3.084,3.091,3.095,1.0
+Bahamas,Paraguay,Dominican Republic,Brazil,Panama,Barbados,3.177,3.417,3.453,3.475,3.617,0.6
+Bahrain,Trinidad and Tobago,Brunei,Sri Lanka,Palestine,Jordan,3.305,3.308,3.812,3.827,3.879,0.6
+Bangladesh,Timor,Myanmar,Laos,Bhutan,India,2.48,2.652,2.749,3.062,3.12,0.6
+Barbados,Jamaica,Trinidad and Tobago,Palestine,Israel,Cyprus,2.674,2.687,3.085,3.119,3.255,0.6
+Belarus,Russia,Latvia,Ukraine,Estonia,Lithuania,2.283,2.484,2.498,3.008,3.381,1.0
+Belgium,Canada,Luxembourg,Netherlands,Australia,Switzerland,1.163,1.214,1.688,1.753,1.754,1.0
+Benin,Guinea,Sierra Leone,Cote d'Ivoire,Burkina Faso,Togo,1.375,1.635,1.737,1.886,2.119,0.8
+Bhutan,Myanmar,India,Nepal,Bangladesh,Timor,2.349,2.669,2.796,3.062,3.243,1.0
+Bolivia,Peru,Ecuador,Laos,Thailand,Chile,2.321,2.482,2.942,3.337,3.398,0.4
+Bosnia and Herzegovina,Serbia,North Macedonia,Czechia,Croatia,Bulgaria,1.535,1.655,2.235,2.296,2.306,1.0
+Botswana,Eswatini,Namibia,South Africa,Lesotho,Zimbabwe,1.181,1.5,1.957,2.109,2.886,1.0
+Brazil,Paraguay,Panama,Venezuela,Dominican Republic,Colombia,2.585,2.701,2.885,3.029,3.094,0.8
+Brunei,Bahrain,Palestine,Cyprus,Jordan,Vietnam,3.308,3.367,3.375,3.376,3.409,0.4
+Bulgaria,Georgia,North Macedonia,Albania,Serbia,Romania,1.834,1.958,1.97,1.982,2.274,0.8
+Burkina Faso,Benin,Guinea,Niger,Sierra Leone,South Sudan,1.886,1.918,2.01,2.172,2.223,1.0
+Burundi,Madagascar,Democratic Republic of Congo,Central African Republic,Uganda,Sierra Leone,1.719,2.163,2.418,2.487,2.517,0.8
+Cambodia,Bolivia,Indonesia,Peru,Myanmar,Uzbekistan,3.811,3.832,3.896,4.021,4.085,0.8
+Cameroon,Togo,Cote d'Ivoire,Uganda,Ghana,Congo,1.769,1.989,2.186,2.281,2.403,0.8
+Canada,Australia,Luxembourg,Belgium,Netherlands,United States,1.085,1.101,1.163,1.365,1.387,0.8
+Cape Verde,Suriname,Dominican Republic,Guyana,Laos,Philippines,3.21,3.424,3.523,3.614,3.632,0.4
+Central African Republic,Burundi,Angola,Democratic Republic of Congo,Uganda,South Sudan,2.418,2.711,2.795,2.889,3.035,0.8
+Chad,Niger,South Sudan,Guinea,Burkina Faso,Nigeria,1.765,2.265,2.342,2.466,2.534,1.0
+Chile,Costa Rica,Taiwan,Argentina,Thailand,United States,2.455,2.612,2.745,2.91,3.028,0.8
+China,North Korea,New Zealand,Ireland,Turkey,Cyprus,2.11,2.688,2.867,3.073,3.144,0.6
+Colombia,Venezuela,Panama,Brazil,Costa Rica,Dominican Republic,2.505,2.947,3.094,3.877,4.205,0.8
+Comoros,Rwanda,Mauritania,Senegal,Ethiopia,Ghana,2.344,2.674,2.916,2.945,2.985,0.6
+Congo,Gabon,Ghana,Angola,Togo,Guinea-Bissau,1.663,1.805,1.809,2.083,2.154,0.6
+Costa Rica,Chile,Thailand,Ecuador,Panama,Brazil,2.455,2.566,2.872,3.111,3.206,0.6
+Cote d'Ivoire,Togo,Uganda,Benin,Cameroon,Tanzania,1.657,1.735,1.737,1.989,2.208,0.8
+Croatia,Hungary,Czechia,Finland,Poland,Serbia,0.987,1.208,1.729,1.752,1.827,0.8
+Cuba,Uruguay,Luxembourg,Canada,Belgium,United States,1.972,1.974,1.993,2.015,2.076,0.6
+Cyprus,Turkey,Israel,Portugal,Italy,United States,1.771,2.167,2.367,2.428,2.558,0.8
+Czechia,Croatia,Hungary,Sweden,Poland,Slovakia,1.208,1.511,1.803,1.866,1.869,0.8
+Democratic Republic of Congo,Burundi,Angola,Rwanda,Madagascar,Togo,2.163,2.31,2.43,2.552,2.573,0.8
+Denmark,Canada,Luxembourg,Norway,Belgium,Germany,2.278,2.285,2.353,2.444,2.536,1.0
+Djibouti,Tanzania,Zambia,Malawi,Guinea-Bissau,Kenya,1.57,2.022,2.167,2.219,2.253,0.8
+Dominican Republic,Venezuela,Panama,Brazil,Paraguay,Ecuador,2.963,2.993,3.029,3.258,3.258,0.6
+Ecuador,Bolivia,Thailand,Paraguay,Costa Rica,Suriname,2.482,2.666,2.845,2.872,2.878,0.6
+Egypt,Cambodia,Uzbekistan,Indonesia,Turkmenistan,Peru,4.391,4.539,4.555,4.716,5.528,0.8
+El Salvador,Guatemala,Paraguay,Nicaragua,Brazil,Mexico,3.495,3.747,3.78,4.078,4.094,1.0
+Equatorial Guinea,Mozambique,Congo,Cameroon,Uganda,Cote d'Ivoire,2.599,2.918,2.948,3.322,3.423,1.0
+Eritrea,Ethiopia,Djibouti,Rwanda,Guinea-Bissau,Madagascar,2.091,2.315,2.372,2.401,2.62,0.8
+Estonia,Latvia,Finland,Poland,Lithuania,Russia,1.577,2.207,2.256,2.533,2.818,0.8
+Eswatini,Botswana,Lesotho,South Africa,Namibia,Zimbabwe,1.181,1.56,1.841,2.093,3.037,1.0
+Ethiopia,Guinea-Bissau,Rwanda,Eritrea,Tanzania,Kenya,1.807,1.958,2.091,2.318,2.326,0.8
+Fiji,Brunei,Bahrain,Trinidad and Tobago,Palestine,Jamaica,3.939,4.126,4.168,4.547,4.802,0.8
+Finland,Poland,Slovenia,Croatia,Hungary,Lithuania,1.352,1.71,1.729,1.938,2.048,1.0
+France,Luxembourg,Switzerland,Canada,Belgium,Sweden,1.606,1.707,1.771,1.777,2.146,0.8
+Gabon,Congo,Ghana,Rwanda,Angola,Guinea-Bissau,1.663,2.18,2.641,2.989,3.01,0.6
+Gambia,Senegal,Ghana,Tanzania,Malawi,Rwanda,1.833,1.899,1.932,2.008,2.228,0.8
+Georgia,Bulgaria,Romania,Armenia,Slovakia,Lebanon,1.834,1.892,2.346,2.518,2.538,0.8
+Germany,Luxembourg,Austria,Switzerland,Canada,Croatia,1.237,1.302,1.502,1.659,1.934,1.0
+Ghana,Congo,Malawi,Rwanda,Togo,Gambia,1.805,1.836,1.854,1.89,1.899,0.4
+Greece,Malta,Albania,Lebanon,Italy,Turkey,1.87,2.478,2.601,2.652,2.664,0.8
+Guatemala,El Salvador,Mexico,Honduras,Nicaragua,Ecuador,3.495,3.833,4.366,4.418,4.443,0.8
+Guinea,Benin,Sierra Leone,Burkina Faso,Tanzania,Uganda,1.375,1.484,1.918,2.201,2.298,0.6
+Guinea-Bissau,Togo,Angola,Rwanda,Ethiopia,Ghana,1.673,1.697,1.8,1.807,2.045,0.8
+Guyana,Suriname,Cape Verde,Ecuador,Dominican Republic,Paraguay,2.297,3.523,3.749,3.923,4.047,0.6
+Haiti,Djibouti,Namibia,Cape Verde,Laos,Guinea-Bissau,3.858,3.895,3.935,3.94,4.139,0.4
+Honduras,Mexico,Costa Rica,Brazil,Guatemala,Nicaragua,3.81,4.29,4.357,4.366,4.584,1.0
+Hungary,Croatia,Czechia,Slovakia,Finland,Poland,0.987,1.511,1.872,1.938,2.137,0.8
+Iceland,Norway,Sweden,Ireland,New Zealand,Netherlands,1.303,1.355,1.67,1.784,1.887,1.0
+India,Bhutan,Nepal,Vanuatu,Bangladesh,Laos,2.669,3.001,3.112,3.12,3.291,0.8
+Indonesia,Myanmar,Bangladesh,Vietnam,Bhutan,Timor,2.563,3.346,3.647,3.683,3.769,0.6
+Iran,Algeria,Tunisia,Kuwait,Morocco,Jordan,1.696,1.744,1.899,1.953,2.581,1.0
+Iraq,Palestine,Jordan,Iran,Algeria,Libya,2.598,2.752,3.451,3.714,3.744,1.0
+Ireland,Netherlands,Norway,New Zealand,Australia,Sweden,1.131,1.33,1.453,1.645,1.66,0.8
+Israel,Portugal,Cyprus,Turkey,Australia,United States,2.119,2.167,2.596,2.605,2.667,0.6
+Italy,Spain,Malta,Portugal,Switzerland,Cyprus,1.914,1.921,2.224,2.377,2.428,0.8
+Jamaica,Barbados,Trinidad and Tobago,Palestine,Turkey,Puerto Rico,2.674,2.895,3.342,3.717,3.748,0.8
+Japan,Singapore,Switzerland,France,Iceland,Portugal,3.126,3.195,3.275,3.361,3.394,1.0
+Jordan,Palestine,Iran,Algeria,Iraq,Kuwait,2.403,2.581,2.614,2.752,3.014,1.0
+Kazakhstan,Kyrgyzstan,Russia,Mongolia,Moldova,Chile,2.448,3.348,3.718,3.783,3.923,0.8
+Kenya,Zambia,Djibouti,Malawi,Ethiopia,Guinea-Bissau,1.528,2.253,2.316,2.326,2.549,1.0
+Kuwait,Iran,Algeria,Tunisia,Morocco,Jordan,1.899,2.381,2.432,2.617,3.014,1.0
+Kyrgyzstan,Kazakhstan,Moldova,Turkmenistan,Mongolia,Russia,2.448,2.709,3.048,3.058,3.727,1.0
+Laos,Timor,Philippines,Bangladesh,Pakistan,Bolivia,1.524,2.011,2.749,2.94,2.942,0.6
+Latvia,Estonia,Lithuania,Ukraine,Russia,Belarus,1.577,2.237,2.297,2.36,2.484,1.0
+Lebanon,Tunisia,Turkey,Albania,Georgia,Greece,1.843,2.361,2.536,2.538,2.601,0.8
+Lesotho,Eswatini,Botswana,South Africa,Namibia,Zimbabwe,1.56,2.109,2.17,2.627,3.299,1.0
+Liberia,Senegal,Togo,Gambia,Ghana,Benin,2.157,2.169,2.23,2.293,2.321,0.8
+Libya,Iran,Algeria,Tunisia,Kuwait,Morocco,3.085,3.292,3.335,3.502,3.612,0.6
+Lithuania,Ukraine,Finland,Poland,Latvia,Russia,1.982,2.048,2.172,2.237,2.275,1.0
+Luxembourg,Canada,Belgium,Germany,Switzerland,France,1.101,1.214,1.237,1.426,1.606,1.0
+Madagascar,Burundi,Democratic Republic of Congo,Rwanda,Eritrea,Tanzania,1.719,2.552,2.577,2.62,2.682,0.4
+Malawi,Zambia,Uganda,Ghana,Angola,Tanzania,1.649,1.81,1.836,1.863,1.873,1.0
+Malaysia,Argentina,Thailand,Peru,Vietnam,Kuwait,2.511,2.947,2.963,3.043,3.239,0.8
+Maldives,Vanuatu,Laos,Brunei,Bangladesh,Vietnam,3.467,3.727,3.756,3.793,3.802,0.4
+Mali,South Sudan,Burkina Faso,Somalia,Niger,Guinea,2.577,2.866,2.973,3.081,3.096,1.0
+Malta,Greece,Italy,Sweden,Portugal,New Zealand,1.87,1.921,2.179,2.22,2.295,1.0
+Mauritania,Senegal,Comoros,Democratic Republic of Congo,Benin,Liberia,2.297,2.674,2.814,2.823,2.824,0.8
+Mauritius,Trinidad and Tobago,Puerto Rico,Bahrain,Barbados,Paraguay,3.721,3.873,4.183,4.33,4.52,0.8
+Mexico,Nicaragua,Ecuador,Honduras,Guatemala,Bolivia,2.923,3.24,3.81,3.833,4.063,1.0
+Moldova,Kyrgyzstan,Turkmenistan,Romania,Ukraine,Slovakia,2.709,2.815,3.287,3.425,3.499,0.8
+Mongolia,Kyrgyzstan,Moldova,Kazakhstan,Turkmenistan,Russia,3.058,3.666,3.718,4.077,4.179,1.0
+Montenegro,Serbia,North Macedonia,Bulgaria,Bosnia and Herzegovina,Albania,2.284,2.366,2.688,2.737,2.845,1.0
+Morocco,Algeria,Tunisia,Iran,Kuwait,Lebanon,1.492,1.758,1.953,2.617,2.832,1.0
+Mozambique,Equatorial Guinea,Uganda,Cameroon,Zimbabwe,Central African Republic,2.599,2.949,3.232,3.262,3.379,1.0
+Myanmar,Bhutan,Indonesia,Bangladesh,Timor,Laos,2.349,2.563,2.652,3.045,3.307,0.8
+Namibia,Botswana,Eswatini,South Africa,Lesotho,Zimbabwe,1.5,2.093,2.155,2.627,2.712,1.0
+Nepal,Bhutan,India,Myanmar,Bangladesh,North Korea,2.796,3.001,3.971,4.157,4.263,1.0
+Netherlands,Ireland,Australia,Canada,Norway,New Zealand,1.131,1.265,1.365,1.522,1.559,1.0
+New Zealand,Australia,Ireland,Netherlands,Sweden,Iceland,1.237,1.453,1.559,1.605,1.784,1.0
+Nicaragua,Mexico,Ecuador,Bolivia,El Salvador,Paraguay,2.923,3.264,3.665,3.78,3.909,1.0
+Niger,Chad,Burkina Faso,Guinea,Benin,Nigeria,1.765,2.01,2.342,2.409,2.518,1.0
+Nigeria,Benin,South Sudan,Guinea,Cote d'Ivoire,Togo,2.172,2.378,2.445,2.48,2.505,0.6
+North Korea,China,Vietnam,United States,India,Bangladesh,2.11,3.464,3.627,3.685,3.714,0.4
+North Macedonia,Bosnia and Herzegovina,Serbia,Bulgaria,Montenegro,Albania,1.655,1.722,1.958,2.366,2.5,1.0
+Norway,Iceland,Ireland,Sweden,Netherlands,Canada,1.303,1.33,1.433,1.522,1.841,0.8
+Oman,Saudi Arabia,Kuwait,Algeria,Iran,United Arab Emirates,3.818,4.36,4.386,4.496,4.729,0.8
+Pakistan,Laos,Comoros,Timor,Senegal,Madagascar,2.94,3.112,3.162,3.207,3.388,0.6
+Palestine,Jordan,Iraq,Lebanon,Iran,Barbados,2.403,2.598,2.977,3.03,3.085,0.6
+Panama,Venezuela,Paraguay,Brazil,Thailand,Colombia,2.144,2.559,2.701,2.903,2.947,0.8
+Papua New Guinea,Namibia,Haiti,Sudan,South Africa,Botswana,4.839,5.221,5.237,5.588,5.642,0.8
+Paraguay,Panama,Brazil,Ecuador,Bahamas,Venezuela,2.559,2.585,2.845,3.177,3.246,0.6
+Peru,Bolivia,Thailand,Malaysia,Ecuador,Argentina,2.321,2.634,2.963,3.057,3.126,0.6
+Philippines,Laos,Timor,Panama,Dominican Republic,Bolivia,2.011,2.889,3.079,3.432,3.526,0.4
+Poland,Finland,Slovenia,Croatia,Czechia,Slovakia,1.352,1.596,1.752,1.866,2.044,1.0
+Portugal,Spain,Canada,Netherlands,Belgium,Ireland,1.886,1.939,1.96,2.059,2.102,0.6
+Puerto Rico,Israel,Panama,Barbados,Trinidad and Tobago,Cyprus,3.019,3.152,3.303,3.458,3.603,0.8
+Qatar,Saudi Arabia,United Arab Emirates,Oman,Bahrain,Jordan,3.87,4.233,4.787,5.111,5.58,1.0
+Romania,Slovakia,Georgia,Hungary,Armenia,Bulgaria,1.606,1.892,2.266,2.267,2.274,1.0
+Russia,Ukraine,Lithuania,Belarus,Latvia,Estonia,1.538,2.275,2.283,2.36,2.818,1.0
+Rwanda,Guinea-Bissau,Ghana,Ethiopia,Angola,Congo,1.8,1.854,1.958,1.983,2.16,0.8
+Saudi Arabia,United Arab Emirates,Oman,Qatar,Algeria,Kuwait,3.276,3.818,3.87,4.051,4.274,1.0
+Senegal,Gambia,Liberia,Ghana,Mauritania,Rwanda,1.833,2.157,2.202,2.297,2.311,0.4
+Serbia,Bosnia and Herzegovina,North Macedonia,Croatia,Bulgaria,Czechia,1.535,1.722,1.827,1.982,2.028,0.8
+Sierra Leone,Guinea,Benin,Burkina Faso,Cote d'Ivoire,Liberia,1.484,1.635,2.172,2.376,2.456,0.8
+Singapore,Iceland,Japan,Malta,Ireland,Portugal,3.03,3.126,3.358,3.365,3.42,0.8
+Slovakia,Romania,Croatia,Czechia,Hungary,Poland,1.606,1.836,1.869,1.872,2.044,0.8
+Slovenia,Poland,Finland,Luxembourg,France,Croatia,1.596,1.71,2.025,2.148,2.208,1.0
+Solomon Islands,Vanuatu,Bangladesh,Brunei,Haiti,Laos,2.663,4.326,4.333,4.334,4.37,0.6
+Somalia,South Sudan,Chad,Burundi,Mali,Burkina Faso,2.303,2.685,2.942,2.973,3.024,0.8
+South Africa,Eswatini,Botswana,Namibia,Lesotho,Equatorial Guinea,1.841,1.957,2.155,2.17,3.9,1.0
+South Korea,Taiwan,Uruguay,Belgium,France,Canada,2.722,3.217,3.332,3.43,3.431,1.0
+South Sudan,Burkina Faso,Chad,Somalia,Guinea,Uganda,2.223,2.265,2.303,2.332,2.337,0.8
+Spain,Portugal,Italy,Netherlands,Australia,Canada,1.886,1.914,1.952,2.139,2.184,1.0
+Sri Lanka,Vanuatu,Brunei,Bahrain,Vietnam,Suriname,3.479,3.811,3.812,3.877,3.896,0.4
+Sudan,Algeria,Morocco,Timor,Senegal,Gambia,3.357,3.651,3.81,3.962,4.047,0.2
+Suriname,Guyana,Ecuador,Cape Verde,Paraguay,Chile,2.297,2.878,3.21,3.334,3.593,0.6
+Sweden,Switzerland,Iceland,Norway,Australia,Netherlands,1.338,1.355,1.433,1.526,1.585,1.0
+Switzerland,Australia,Sweden,Luxembourg,Canada,Austria,1.27,1.338,1.426,1.442,1.469,1.0
+Syria,Libya,Tunisia,Lebanon,Yemen,Palestine,3.658,4.812,4.815,4.863,4.897,0.8
+Taiwan,Chile,South Korea,Argentina,Portugal,Thailand,2.612,2.722,2.806,3.043,3.109,0.8
+Tajikistan,Azerbaijan,Uzbekistan,Turkmenistan,Bangladesh,Kyrgyzstan,2.829,3.058,3.628,3.819,3.855,0.8
+Tanzania,Djibouti,Uganda,Malawi,Gambia,Guinea-Bissau,1.57,1.584,1.873,1.932,2.063,0.6
+Thailand,Costa Rica,Vietnam,Peru,Ecuador,Panama,2.566,2.576,2.634,2.666,2.903,0.8
+Timor,Laos,Bangladesh,Philippines,Myanmar,Pakistan,1.524,2.48,2.889,3.045,3.162,0.6
+Togo,Cote d'Ivoire,Guinea-Bissau,Cameroon,Uganda,Ghana,1.657,1.673,1.769,1.854,1.89,0.8
+Trinidad and Tobago,Barbados,Jamaica,Palestine,Bahrain,Puerto Rico,2.687,2.895,3.281,3.305,3.458,0.8
+Tunisia,Algeria,Iran,Morocco,Lebanon,Kuwait,1.58,1.744,1.758,1.843,2.432,1.0
+Turkey,Cyprus,Lebanon,Malta,Israel,Portugal,1.771,2.361,2.515,2.596,2.598,0.4
+Turkmenistan,Uzbekistan,Moldova,Kyrgyzstan,Azerbaijan,Tajikistan,2.661,2.815,3.048,3.091,3.628,0.8
+Uganda,Tanzania,Cote d'Ivoire,Malawi,Togo,Ghana,1.584,1.735,1.81,1.854,1.911,0.8
+Ukraine,Russia,Lithuania,Latvia,Belarus,Estonia,1.538,1.982,2.297,2.498,3.059,1.0
+United Arab Emirates,Saudi Arabia,Qatar,Iran,Brunei,Algeria,3.276,4.233,4.268,4.485,4.694,0.8
+United Kingdom,Ireland,Netherlands,Spain,Belgium,Norway,1.826,1.906,2.278,2.287,2.412,1.0
+United States,Canada,Uruguay,Australia,Luxembourg,Belgium,1.387,1.669,1.769,1.79,1.891,1.0
+Uruguay,United States,Canada,Belgium,Cuba,Australia,1.669,1.791,1.88,1.972,2.064,0.8
+Uzbekistan,Turkmenistan,Tajikistan,Azerbaijan,Kyrgyzstan,Dominican Republic,2.661,3.058,3.418,3.903,3.94,0.6
+Vanuatu,Solomon Islands,India,Laos,Vietnam,Timor,2.663,3.112,3.249,3.289,3.319,0.4
+Venezuela,Panama,Colombia,Brazil,Dominican Republic,Paraguay,2.144,2.505,2.885,2.963,3.246,0.8
+Vietnam,Thailand,Malaysia,Vanuatu,Brunei,Myanmar,2.576,3.043,3.289,3.409,3.426,0.4
+Yemen,Afghanistan,Libya,Sudan,Syria,Democratic Republic of Congo,3.398,4.725,4.767,4.863,5.616,0.8
+Zambia,Kenya,Malawi,Djibouti,Guinea-Bissau,Congo,1.528,1.649,2.022,2.173,2.304,1.0
+Zimbabwe,Djibouti,Tanzania,Namibia,Botswana,Eswatini,2.646,2.648,2.712,2.886,3.037,0.6

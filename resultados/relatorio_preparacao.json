@@ -1,0 +1,289 @@
+{
+  "entendimento": {
+    "registros": 7273,
+    "colunas": 35,
+    "colunas_de_causa": 32,
+    "anos": [
+      1990,
+      2019
+    ],
+    "entidades_distintas": 261,
+    "duplicados_pais_ano": 0,
+    "ausentes_pct_por_coluna": {
+      "code": 14.7,
+      "meningitis": 6.0,
+      "alzheimer's_diesease": 6.0,
+      "parkinson's_disease": 6.0,
+      "nutritional_deficiency": 6.0,
+      "malaria": 6.0,
+      "drowning": 6.0,
+      "interpersonal_violence": 6.0,
+      "maternal_disorders": 6.0,
+      "hiv/aids": 6.0,
+      "drug_use_disorders": 6.0,
+      "tuberculosis": 6.0,
+      "cardiovascular_diseases": 6.0,
+      "lower_respiratory_infections": 6.0,
+      "neonatal_disorders": 6.0,
+      "alcohol_use_disorders": 6.0,
+      "self_harm": 6.0,
+      "exposure_to_forces_of_nature": 6.0,
+      "diarrheal_diseases": 6.0,
+      "environmental_heat_and_cold_exposure": 6.0,
+      "neoplasms": 6.0,
+      "conflict_and_terrorism": 6.0,
+      "diabetes_mellitus": 6.0,
+      "chronic_kidney_disease": 6.0,
+      "poisonings": 6.0,
+      "protein_energy_malnutrition": 6.0,
+      "terrorism": 60.3,
+      "road_injuries": 6.0,
+      "chronic_respiratory_diseases": 6.0,
+      "chronic_liver_diseases": 6.0,
+      "digestive_diseases": 6.0,
+      "fire_heat_hot_substance": 6.0,
+      "acute_hepatitis": 6.0
+    },
+    "registros_sem_codigo_iso": 1067,
+    "registros_codigo_owid": 66
+  },
+  "subcategorias": {
+    "terrorism": {
+      "categoria_mae": "conflict_and_terrorism",
+      "correlacao": 0.558,
+      "sub_maior_que_mae_pct": 2.27
+    },
+    "protein_energy_malnutrition": {
+      "categoria_mae": "nutritional_deficiency",
+      "correlacao": 0.9967,
+      "sub_maior_que_mae_pct": 0.0
+    }
+  },
+  "selecao_registros": {
+    "removidos_agregados_regionais": [
+      "African Region (WHO)",
+      "Australasia & Oceania",
+      "Bosnia-Herzegovina",
+      "Central America & Caribbean",
+      "Central Asia",
+      "Czechoslovakia",
+      "East Asia",
+      "East Asia & Pacific (WB)",
+      "East Germany (GDR)",
+      "East Timor",
+      "Eastern Europe",
+      "Eastern Mediterranean Region (WHO)",
+      "England",
+      "Europe & Central Asia (WB)",
+      "European Region (WHO)",
+      "G20",
+      "International",
+      "Kosovo",
+      "Latin America & Caribbean (WB)",
+      "Macau",
+      "Middle East & North Africa",
+      "Middle East & North Africa (WB)",
+      "North America",
+      "North America (WB)",
+      "Northern Ireland",
+      "OECD Countries",
+      "Region of the Americas (WHO)",
+      "Scotland",
+      "Serbia-Montenegro",
+      "South America",
+      "South Asia",
+      "South Asia (WB)",
+      "South-East Asia Region (WHO)",
+      "Southeast Asia",
+      "Sub-Saharan Africa",
+      "Sub-Saharan Africa (WB)",
+      "USSR",
+      "Wales",
+      "West Germany (FRG)",
+      "Western Europe",
+      "Western Pacific Region (WHO)",
+      "World",
+      "World (excluding China)",
+      "World Bank High Income",
+      "World Bank Low Income",
+      "World Bank Lower Middle Income",
+      "World Bank Upper Middle Income",
+      "Yugoslavia",
+      "Zaire"
+    ],
+    "removidos_serie_incompleta_ou_ausentes": [
+      "French Guiana",
+      "French Polynesia",
+      "Guadeloupe",
+      "Hong Kong",
+      "Martinique",
+      "New Caledonia",
+      "Wallis and Futuna",
+      "Western Sahara"
+    ],
+    "removidos_poucas_mortes": [
+      "American Samoa",
+      "Andorra",
+      "Antigua and Barbuda",
+      "Belize",
+      "Bermuda",
+      "Cook Islands",
+      "Dominica",
+      "Greenland",
+      "Grenada",
+      "Guam",
+      "Kiribati",
+      "Marshall Islands",
+      "Micronesia (country)",
+      "Monaco",
+      "Nauru",
+      "Niue",
+      "Northern Mariana Islands",
+      "Palau",
+      "Saint Kitts and Nevis",
+      "Saint Lucia",
+      "Saint Vincent and the Grenadines",
+      "Samoa",
+      "San Marino",
+      "Sao Tome and Principe",
+      "Seychelles",
+      "Tokelau",
+      "Tonga",
+      "Tuvalu",
+      "United States Virgin Islands"
+    ],
+    "paises_mantidos": 175
+  },
+  "selecao_atributos": {
+    "participacao_media_pct": {
+      "exposure_to_forces_of_nature": 0.056,
+      "environmental_heat_and_cold_exposure": 0.088,
+      "drug_use_disorders": 0.118,
+      "acute_hepatitis": 0.169,
+      "poisonings": 0.171,
+      "alcohol_use_disorders": 0.309,
+      "fire_heat_hot_substance": 0.312,
+      "conflict_and_terrorism": 0.44,
+      "parkinson's_disease": 0.504,
+      "maternal_disorders": 0.599,
+      "drowning": 0.616,
+      "meningitis": 0.821,
+      "interpersonal_violence": 1.037,
+      "nutritional_deficiency": 1.187,
+      "self_harm": 1.338,
+      "hiv/aids": 2.145,
+      "alzheimer's_diesease": 2.156,
+      "malaria": 2.27,
+      "chronic_kidney_disease": 2.365,
+      "chronic_liver_diseases": 2.568,
+      "tuberculosis": 2.658,
+      "road_injuries": 2.844,
+      "diabetes_mellitus": 3.045,
+      "diarrheal_diseases": 4.221,
+      "chronic_respiratory_diseases": 4.252,
+      "digestive_diseases": 4.526,
+      "neonatal_disorders": 5.629,
+      "lower_respiratory_infections": 6.728,
+      "neoplasms": 15.352,
+      "cardiovascular_diseases": 31.477
+    },
+    "descartadas_baixa_participacao": [
+      "drug_use_disorders",
+      "exposure_to_forces_of_nature",
+      "environmental_heat_and_cold_exposure",
+      "poisonings",
+      "acute_hepatitis"
+    ],
+    "pares_alta_correlacao": [
+      {
+        "par": [
+          "alzheimer's_diesease",
+          "parkinson's_disease"
+        ],
+        "r": 0.923,
+        "descartada": "parkinson's_disease"
+      }
+    ],
+    "maiores_correlacoes": [
+      {
+        "par": [
+          "alzheimer's_diesease",
+          "parkinson's_disease"
+        ],
+        "r": 0.923
+      },
+      {
+        "par": [
+          "parkinson's_disease",
+          "neoplasms"
+        ],
+        "r": 0.895
+      },
+      {
+        "par": [
+          "chronic_liver_diseases",
+          "digestive_diseases"
+        ],
+        "r": 0.889
+      },
+      {
+        "par": [
+          "alzheimer's_diesease",
+          "neoplasms"
+        ],
+        "r": 0.847
+      },
+      {
+        "par": [
+          "meningitis",
+          "diarrheal_diseases"
+        ],
+        "r": 0.837
+      }
+    ],
+    "atributos_selecionados": [
+      "meningitis",
+      "alzheimer's_diesease",
+      "nutritional_deficiency",
+      "malaria",
+      "drowning",
+      "interpersonal_violence",
+      "maternal_disorders",
+      "hiv/aids",
+      "tuberculosis",
+      "cardiovascular_diseases",
+      "lower_respiratory_infections",
+      "neonatal_disorders",
+      "alcohol_use_disorders",
+      "self_harm",
+      "diarrheal_diseases",
+      "neoplasms",
+      "conflict_and_terrorism",
+      "diabetes_mellitus",
+      "chronic_kidney_disease",
+      "road_injuries",
+      "chronic_respiratory_diseases",
+      "chronic_liver_diseases",
+      "digestive_diseases",
+      "fire_heat_hot_substance"
+    ]
+  },
+  "transformacao": {
+    "metodo": "raiz quadrada da proporção + z-score (Orange Normalize, NormalizeBySD)",
+    "assimetria_antes_top5": {
+      "conflict_and_terrorism": 8.15,
+      "interpersonal_violence": 4.1,
+      "hiv/aids": 3.79,
+      "road_injuries": 3.52,
+      "diabetes_mellitus": 3.15
+    },
+    "assimetria_depois_top5": {
+      "conflict_and_terrorism": 4.36,
+      "interpersonal_violence": 1.84,
+      "hiv/aids": 2.13,
+      "road_injuries": 1.72,
+      "diabetes_mellitus": 1.44
+    },
+    "linhas_tabela_orange": 350
+  }
+}

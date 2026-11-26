@@ -1,0 +1,867 @@
+{
+  "contexto": {
+    "dataset": "Annual deaths by cause (Our World in Data / IHME Global Burden of Disease 2019), via Kaggle",
+    "unidade_de_analise": "país-ano; cada país é descrito pela PROPORÇÃO das suas mortes em cada causa",
+    "anos_comparados": [
+      1990,
+      2019
+    ],
+    "paises_analisados": 175,
+    "observacao_importante": "As proporções indicam a COMPOSIÇÃO das mortes, não a taxa de mortalidade. Um aumento na participação de uma causa pode ocorrer porque outras causas diminuíram."
+  },
+  "preparacao": {
+    "removidos": {
+      "agregados_regionais_e_historicos": 49,
+      "territorios_com_serie_incompleta": 8,
+      "paises_com_menos_de_1000_mortes_por_ano": 29
+    },
+    "colunas_removidas": {
+      "terrorismo": "60% ausente e já incluído em 'conflitos e terrorismo'",
+      "desnutricao_proteico_calorica": "subcategoria de 'deficiências nutricionais' (r = 0,997)",
+      "baixa_participacao_media_<0,2%": [
+        "Uso de drogas",
+        "Desastres naturais",
+        "Exposição a calor/frio",
+        "Envenenamentos",
+        "Hepatite aguda"
+      ],
+      "redundantes_correlacao_>0,9": [
+        "Parkinson (r = 0.923 com Alzheimer e demências)"
+      ]
+    },
+    "n_atributos_usados": 24,
+    "transformacao": "raiz quadrada da proporção + padronização z-score"
+  },
+  "agrupamento": {
+    "metodo": "k-means sobre os perfis de 1990 e 2019 juntos",
+    "silhueta_por_k": {
+      "2": 0.2982,
+      "3": 0.2372,
+      "4": 0.2088,
+      "5": 0.1934,
+      "6": 0.1969,
+      "7": 0.1787,
+      "8": 0.174
+    },
+    "k_escolhido": 3,
+    "concordancia_com_hierarquico_ward_ARI": 0.725,
+    "grupos": [
+      {
+        "grupo": 1,
+        "n_1990": 46,
+        "n_2019": 66,
+        "grandes_grupos_pct": {
+          "Doenças crônicas": 90.8,
+          "Infecciosas/maternas/neonatais/nutricionais": 4.9,
+          "Causas externas": 4.3
+        },
+        "principais_causas_pct": {
+          "Doenças cardiovasculares": 44.8,
+          "Câncer (neoplasias)": 25.2,
+          "Doenças respiratórias crônicas": 4.6,
+          "Doenças digestivas": 4.2,
+          "Alzheimer e demências": 3.9,
+          "Infecções respiratórias inferiores": 3.5
+        },
+        "causas_acima_da_media": [
+          "Câncer (neoplasias)",
+          "Alzheimer e demências",
+          "Doenças cardiovasculares",
+          "Uso de álcool"
+        ],
+        "causas_abaixo_da_media": [
+          "Transtornos neonatais",
+          "Transtornos maternos",
+          "Tuberculose"
+        ],
+        "exemplos_2019": [
+          "Albania",
+          "Argentina",
+          "Armenia",
+          "Australia",
+          "Austria",
+          "Barbados",
+          "Belarus",
+          "Belgium",
+          "Bosnia and Herzegovina",
+          "Bulgaria",
+          "Canada",
+          "Chile"
+        ]
+      },
+      {
+        "grupo": 2,
+        "n_1990": 63,
+        "n_2019": 70,
+        "grandes_grupos_pct": {
+          "Doenças crônicas": 71.9,
+          "Infecciosas/maternas/neonatais/nutricionais": 18.4,
+          "Causas externas": 9.7
+        },
+        "principais_causas_pct": {
+          "Doenças cardiovasculares": 33.9,
+          "Câncer (neoplasias)": 14.2,
+          "Infecções respiratórias inferiores": 5.7,
+          "Transtornos neonatais": 5.6,
+          "Doenças digestivas": 5.1,
+          "Doenças respiratórias crônicas": 4.9
+        },
+        "causas_acima_da_media": [
+          "Acidentes de trânsito",
+          "Afogamento",
+          "Doença renal crônica",
+          "Diabetes"
+        ],
+        "causas_abaixo_da_media": [
+          "Malária",
+          "Meningite",
+          "Deficiências nutricionais"
+        ],
+        "exemplos_2019": [
+          "Afghanistan",
+          "Algeria",
+          "Azerbaijan",
+          "Bahamas",
+          "Bahrain",
+          "Bangladesh",
+          "Bhutan",
+          "Bolivia",
+          "Botswana",
+          "Brazil",
+          "Brunei",
+          "Cambodia"
+        ]
+      },
+      {
+        "grupo": 3,
+        "n_1990": 66,
+        "n_2019": 39,
+        "grandes_grupos_pct": {
+          "Doenças crônicas": 34.4,
+          "Infecciosas/maternas/neonatais/nutricionais": 59.5,
+          "Causas externas": 6.1
+        },
+        "principais_causas_pct": {
+          "Doenças cardiovasculares": 14.3,
+          "Infecções respiratórias inferiores": 11.5,
+          "Doenças diarreicas": 11.3,
+          "Transtornos neonatais": 11.1,
+          "Malária": 7.2,
+          "Tuberculose": 6.5
+        },
+        "causas_acima_da_media": [
+          "Meningite",
+          "Doenças diarreicas",
+          "Malária",
+          "Tuberculose"
+        ],
+        "causas_abaixo_da_media": [
+          "Doenças cardiovasculares",
+          "Câncer (neoplasias)",
+          "Alzheimer e demências"
+        ],
+        "exemplos_2019": [
+          "Angola",
+          "Benin",
+          "Burkina Faso",
+          "Burundi",
+          "Cameroon",
+          "Central African Republic",
+          "Chad",
+          "Comoros",
+          "Congo",
+          "Cote d'Ivoire",
+          "Democratic Republic of Congo",
+          "Djibouti"
+        ]
+      }
+    ],
+    "pca": {
+      "variancia_explicada_pc1_pc2": [
+        0.41,
+        0.11
+      ],
+      "cargas_extremas_pc1": {
+        "Câncer (neoplasias)": -0.3,
+        "Doenças cardiovasculares": -0.27,
+        "Alzheimer e demências": -0.27,
+        "Transtornos maternos": 0.29,
+        "Doenças diarreicas": 0.3,
+        "Meningite": 0.3
+      }
+    }
+  },
+  "similaridade_2019": {
+    "metrica": "distância euclidiana (com conferência pela distância de cosseno)",
+    "pares_mais_semelhantes": [
+      {
+        "pais_a": "Croatia",
+        "pais_b": "Hungary",
+        "distancia": 0.987
+      },
+      {
+        "pais_a": "Australia",
+        "pais_b": "Canada",
+        "distancia": 1.085
+      },
+      {
+        "pais_a": "Canada",
+        "pais_b": "Luxembourg",
+        "distancia": 1.101
+      },
+      {
+        "pais_a": "Ireland",
+        "pais_b": "Netherlands",
+        "distancia": 1.131
+      },
+      {
+        "pais_a": "Belgium",
+        "pais_b": "Canada",
+        "distancia": 1.163
+      },
+      {
+        "pais_a": "Botswana",
+        "pais_b": "Eswatini",
+        "distancia": 1.181
+      },
+      {
+        "pais_a": "Croatia",
+        "pais_b": "Czechia",
+        "distancia": 1.208
+      },
+      {
+        "pais_a": "Belgium",
+        "pais_b": "Luxembourg",
+        "distancia": 1.214
+      }
+    ],
+    "pares_mais_diferentes": [
+      {
+        "pais_a": "Mauritius",
+        "pais_b": "Niger",
+        "distancia": 10.732
+      },
+      {
+        "pais_a": "El Salvador",
+        "pais_b": "Niger",
+        "distancia": 10.591
+      },
+      {
+        "pais_a": "Mauritius",
+        "pais_b": "Somalia",
+        "distancia": 10.59
+      }
+    ],
+    "5_vizinhos_mais_proximos": {
+      "Brazil": [
+        "Paraguay",
+        "Panama",
+        "Venezuela",
+        "Dominican Republic",
+        "Colombia"
+      ],
+      "China": [
+        "North Korea",
+        "New Zealand",
+        "Ireland",
+        "Turkey",
+        "Cyprus"
+      ],
+      "Germany": [
+        "Luxembourg",
+        "Austria",
+        "Switzerland",
+        "Canada",
+        "Croatia"
+      ],
+      "India": [
+        "Bhutan",
+        "Nepal",
+        "Vanuatu",
+        "Bangladesh",
+        "Laos"
+      ],
+      "Japan": [
+        "Singapore",
+        "Switzerland",
+        "France",
+        "Iceland",
+        "Portugal"
+      ],
+      "Mexico": [
+        "Nicaragua",
+        "Ecuador",
+        "Honduras",
+        "Guatemala",
+        "Bolivia"
+      ],
+      "Nigeria": [
+        "Benin",
+        "South Sudan",
+        "Guinea",
+        "Cote d'Ivoire",
+        "Togo"
+      ],
+      "Russia": [
+        "Ukraine",
+        "Lithuania",
+        "Belarus",
+        "Latvia",
+        "Estonia"
+      ],
+      "South Africa": [
+        "Eswatini",
+        "Botswana",
+        "Namibia",
+        "Lesotho",
+        "Equatorial Guinea"
+      ],
+      "United States": [
+        "Canada",
+        "Uruguay",
+        "Australia",
+        "Luxembourg",
+        "Belgium"
+      ]
+    },
+    "correlacao_spearman_euclidiana_vs_cosseno": 0.87
+  },
+  "outliers_2019": {
+    "criterio": "top 12 maiores distâncias ao perfil médio; confirmado com Isolation Forest",
+    "paises": [
+      {
+        "pais": "Mali",
+        "distancia_ao_perfil_medio": 6.85,
+        "tambem_isolation_forest": true,
+        "causas_que_mais_diferenciam": [
+          {
+            "causa": "Deficiências nutricionais",
+            "z": 4.8,
+            "participacao_pct": 8.54,
+            "mediana_global_pct": 0.28
+          },
+          {
+            "causa": "Meningite",
+            "z": 2.81,
+            "participacao_pct": 3.6,
+            "mediana_global_pct": 0.15
+          },
+          {
+            "causa": "Transtornos neonatais",
+            "z": 2.39,
+            "participacao_pct": 18.4,
+            "mediana_global_pct": 2.1
+          }
+        ]
+      },
+      {
+        "pais": "Niger",
+        "distancia_ao_perfil_medio": 6.8,
+        "tambem_isolation_forest": true,
+        "causas_que_mais_diferenciam": [
+          {
+            "causa": "Meningite",
+            "z": 3.3,
+            "participacao_pct": 4.53,
+            "mediana_global_pct": 0.15
+          },
+          {
+            "causa": "Doenças diarreicas",
+            "z": 2.83,
+            "participacao_pct": 16.73,
+            "mediana_global_pct": 0.64
+          },
+          {
+            "causa": "Malária",
+            "z": 2.53,
+            "participacao_pct": 13.89,
+            "mediana_global_pct": 0.0
+          }
+        ]
+      },
+      {
+        "pais": "Qatar",
+        "distancia_ao_perfil_medio": 6.6,
+        "tambem_isolation_forest": false,
+        "causas_que_mais_diferenciam": [
+          {
+            "causa": "Acidentes de trânsito",
+            "z": 4.44,
+            "participacao_pct": 17.84,
+            "mediana_global_pct": 2.08
+          },
+          {
+            "causa": "Queimaduras/fogo",
+            "z": 2.77,
+            "participacao_pct": 0.85,
+            "mediana_global_pct": 0.23
+          },
+          {
+            "causa": "Suicídio/autolesão",
+            "z": 2.5,
+            "participacao_pct": 3.17,
+            "mediana_global_pct": 1.18
+          }
+        ]
+      },
+      {
+        "pais": "Somalia",
+        "distancia_ao_perfil_medio": 6.58,
+        "tambem_isolation_forest": true,
+        "causas_que_mais_diferenciam": [
+          {
+            "causa": "Deficiências nutricionais",
+            "z": 3.28,
+            "participacao_pct": 4.83,
+            "mediana_global_pct": 0.28
+          },
+          {
+            "causa": "Tuberculose",
+            "z": 2.72,
+            "participacao_pct": 12.81,
+            "mediana_global_pct": 0.57
+          },
+          {
+            "causa": "Meningite",
+            "z": 2.43,
+            "participacao_pct": 2.96,
+            "mediana_global_pct": 0.15
+          }
+        ]
+      },
+      {
+        "pais": "Afghanistan",
+        "distancia_ao_perfil_medio": 6.48,
+        "tambem_isolation_forest": true,
+        "causas_que_mais_diferenciam": [
+          {
+            "causa": "Conflitos e terrorismo",
+            "z": 7.13,
+            "participacao_pct": 11.23,
+            "mediana_global_pct": 0.0
+          },
+          {
+            "causa": "Transtornos maternos",
+            "z": 1.81,
+            "participacao_pct": 1.87,
+            "mediana_global_pct": 0.16
+          },
+          {
+            "causa": "Transtornos neonatais",
+            "z": 1.51,
+            "participacao_pct": 10.95,
+            "mediana_global_pct": 2.1
+          }
+        ]
+      },
+      {
+        "pais": "Guatemala",
+        "distancia_ao_perfil_medio": 6.44,
+        "tambem_isolation_forest": true,
+        "causas_que_mais_diferenciam": [
+          {
+            "causa": "Violência interpessoal",
+            "z": 3.28,
+            "participacao_pct": 6.81,
+            "mediana_global_pct": 0.55
+          },
+          {
+            "causa": "Uso de álcool",
+            "z": 3.06,
+            "participacao_pct": 1.92,
+            "mediana_global_pct": 0.15
+          },
+          {
+            "causa": "Doenças digestivas",
+            "z": 2.43,
+            "participacao_pct": 9.28,
+            "mediana_global_pct": 4.62
+          }
+        ]
+      },
+      {
+        "pais": "Chad",
+        "distancia_ao_perfil_medio": 6.44,
+        "tambem_isolation_forest": true,
+        "causas_que_mais_diferenciam": [
+          {
+            "causa": "Doenças diarreicas",
+            "z": 3.41,
+            "participacao_pct": 21.87,
+            "mediana_global_pct": 0.64
+          },
+          {
+            "causa": "Meningite",
+            "z": 2.65,
+            "participacao_pct": 3.33,
+            "mediana_global_pct": 0.15
+          },
+          {
+            "causa": "Transtornos maternos",
+            "z": 2.16,
+            "participacao_pct": 2.33,
+            "mediana_global_pct": 0.16
+          }
+        ]
+      },
+      {
+        "pais": "El Salvador",
+        "distancia_ao_perfil_medio": 6.36,
+        "tambem_isolation_forest": false,
+        "causas_que_mais_diferenciam": [
+          {
+            "causa": "Violência interpessoal",
+            "z": 3.59,
+            "participacao_pct": 7.68,
+            "mediana_global_pct": 0.55
+          },
+          {
+            "causa": "Uso de álcool",
+            "z": 3.41,
+            "participacao_pct": 2.2,
+            "mediana_global_pct": 0.15
+          },
+          {
+            "causa": "Doença renal crônica",
+            "z": 3.03,
+            "participacao_pct": 10.3,
+            "mediana_global_pct": 2.53
+          }
+        ]
+      },
+      {
+        "pais": "Egypt",
+        "distancia_ao_perfil_medio": 6.31,
+        "tambem_isolation_forest": true,
+        "causas_que_mais_diferenciam": [
+          {
+            "causa": "Doenças hepáticas crônicas",
+            "z": 4.03,
+            "participacao_pct": 10.36,
+            "mediana_global_pct": 2.37
+          },
+          {
+            "causa": "Doenças digestivas",
+            "z": 3.36,
+            "participacao_pct": 11.45,
+            "mediana_global_pct": 4.62
+          },
+          {
+            "causa": "Acidentes de trânsito",
+            "z": 1.18,
+            "participacao_pct": 4.88,
+            "mediana_global_pct": 2.08
+          }
+        ]
+      },
+      {
+        "pais": "Papua New Guinea",
+        "distancia_ao_perfil_medio": 6.22,
+        "tambem_isolation_forest": true,
+        "causas_que_mais_diferenciam": [
+          {
+            "causa": "Queimaduras/fogo",
+            "z": 3.69,
+            "participacao_pct": 1.14,
+            "mediana_global_pct": 0.23
+          },
+          {
+            "causa": "Doenças respiratórias crônicas",
+            "z": 2.36,
+            "participacao_pct": 11.34,
+            "mediana_global_pct": 3.77
+          },
+          {
+            "causa": "Diabetes",
+            "z": 1.32,
+            "participacao_pct": 7.45,
+            "mediana_global_pct": 2.8
+          }
+        ]
+      },
+      {
+        "pais": "Mozambique",
+        "distancia_ao_perfil_medio": 6.2,
+        "tambem_isolation_forest": false,
+        "causas_que_mais_diferenciam": [
+          {
+            "causa": "HIV/AIDS",
+            "z": 3.12,
+            "participacao_pct": 27.01,
+            "mediana_global_pct": 0.53
+          },
+          {
+            "causa": "Tuberculose",
+            "z": 1.97,
+            "participacao_pct": 8.43,
+            "mediana_global_pct": 0.57
+          },
+          {
+            "causa": "Malária",
+            "z": 1.83,
+            "participacao_pct": 8.36,
+            "mediana_global_pct": 0.0
+          }
+        ]
+      },
+      {
+        "pais": "Central African Republic",
+        "distancia_ao_perfil_medio": 6.2,
+        "tambem_isolation_forest": false,
+        "causas_que_mais_diferenciam": [
+          {
+            "causa": "Tuberculose",
+            "z": 2.87,
+            "participacao_pct": 13.76,
+            "mediana_global_pct": 0.57
+          },
+          {
+            "causa": "Doenças diarreicas",
+            "z": 2.41,
+            "participacao_pct": 13.43,
+            "mediana_global_pct": 0.64
+          },
+          {
+            "causa": "Deficiências nutricionais",
+            "z": 1.63,
+            "participacao_pct": 1.99,
+            "mediana_global_pct": 0.28
+          }
+        ]
+      }
+    ],
+    "isolation_forest_detectou": [
+      "Afghanistan",
+      "Chad",
+      "Egypt",
+      "Guatemala",
+      "Mali",
+      "Niger",
+      "Papua New Guinea",
+      "Somalia",
+      "Yemen"
+    ],
+    "causas_com_mais_outliers_IQR": {
+      "Malária": 38,
+      "Conflitos e terrorismo": 32,
+      "HIV/AIDS": 27,
+      "Meningite": 24,
+      "Uso de álcool": 17,
+      "Violência interpessoal": 13
+    }
+  },
+  "evolucao_1990_2019": {
+    "paises_que_mudaram_de_grupo": 47,
+    "total_paises": 175,
+    "transicoes": {
+      "1->1": 46,
+      "2->1": 20,
+      "2->2": 43,
+      "3->2": 27,
+      "3->3": 39
+    },
+    "mudancas_detalhadas": [
+      {
+        "grupo_1990": 2,
+        "grupo_2019": 1,
+        "pais": [
+          "Albania",
+          "Argentina",
+          "Armenia",
+          "Barbados",
+          "Chile",
+          "China",
+          "Cyprus",
+          "Georgia",
+          "Jamaica",
+          "Kazakhstan",
+          "Kuwait",
+          "Lebanon",
+          "Moldova",
+          "North Korea",
+          "Puerto Rico",
+          "South Korea",
+          "Syria",
+          "Taiwan",
+          "Tunisia",
+          "Turkey"
+        ]
+      },
+      {
+        "grupo_1990": 3,
+        "grupo_2019": 2,
+        "pais": [
+          "Afghanistan",
+          "Bangladesh",
+          "Bhutan",
+          "Bolivia",
+          "Botswana",
+          "Cambodia",
+          "Cape Verde",
+          "Dominican Republic",
+          "Eswatini",
+          "Gabon",
+          "Guatemala",
+          "Haiti",
+          "India",
+          "Indonesia",
+          "Laos",
+          "Morocco",
+          "Myanmar",
+          "Namibia",
+          "Nepal",
+          "Nicaragua",
+          "Pakistan",
+          "Papua New Guinea",
+          "Peru",
+          "Sudan",
+          "Tajikistan",
+          "Timor",
+          "Yemen"
+        ]
+      }
+    ],
+    "maiores_deslocamentos": [
+      {
+        "pais": "Eritrea",
+        "deslocamento": 9.42,
+        "grupo_1990": 3,
+        "grupo_2019": 3,
+        "maiores_variacoes_pp": {
+          "Conflitos e terrorismo": -22.8,
+          "Doenças cardiovasculares": 9.7,
+          "Deficiências nutricionais": -7.5
+        }
+      },
+      {
+        "pais": "Kuwait",
+        "deslocamento": 8.51,
+        "grupo_1990": 2,
+        "grupo_2019": 1,
+        "maiores_variacoes_pp": {
+          "Conflitos e terrorismo": -24.2,
+          "Doenças cardiovasculares": 12.9,
+          "Câncer (neoplasias)": 7.0
+        }
+      },
+      {
+        "pais": "Liberia",
+        "deslocamento": 6.73,
+        "grupo_1990": 3,
+        "grupo_2019": 3,
+        "maiores_variacoes_pp": {
+          "Conflitos e terrorismo": -11.2,
+          "Doenças cardiovasculares": 6.5,
+          "Infecções respiratórias inferiores": -5.9
+        }
+      },
+      {
+        "pais": "Timor",
+        "deslocamento": 6.62,
+        "grupo_1990": 3,
+        "grupo_2019": 2,
+        "maiores_variacoes_pp": {
+          "Doenças cardiovasculares": 23.8,
+          "Infecções respiratórias inferiores": -12.8,
+          "Deficiências nutricionais": -7.0
+        }
+      },
+      {
+        "pais": "Nicaragua",
+        "deslocamento": 6.62,
+        "grupo_1990": 3,
+        "grupo_2019": 2,
+        "maiores_variacoes_pp": {
+          "Doenças diarreicas": -13.4,
+          "Transtornos neonatais": -12.7,
+          "Doenças cardiovasculares": 12.0
+        }
+      },
+      {
+        "pais": "Bhutan",
+        "deslocamento": 6.48,
+        "grupo_1990": 3,
+        "grupo_2019": 2,
+        "maiores_variacoes_pp": {
+          "Doenças cardiovasculares": 18.3,
+          "Malária": -15.1,
+          "Transtornos neonatais": -13.4
+        }
+      },
+      {
+        "pais": "El Salvador",
+        "deslocamento": 6.36,
+        "grupo_1990": 2,
+        "grupo_2019": 2,
+        "maiores_variacoes_pp": {
+          "Doença renal crônica": 8.2,
+          "Transtornos neonatais": -8.2,
+          "Doenças diarreicas": -7.3
+        }
+      },
+      {
+        "pais": "Equatorial Guinea",
+        "deslocamento": 6.3,
+        "grupo_1990": 3,
+        "grupo_2019": 3,
+        "maiores_variacoes_pp": {
+          "HIV/AIDS": 29.3,
+          "Doenças diarreicas": -19.3,
+          "Tuberculose": -9.4
+        }
+      },
+      {
+        "pais": "Turkmenistan",
+        "deslocamento": 6.14,
+        "grupo_1990": 2,
+        "grupo_2019": 2,
+        "maiores_variacoes_pp": {
+          "Doenças cardiovasculares": 17.4,
+          "Infecções respiratórias inferiores": -14.6,
+          "Doenças diarreicas": -4.8
+        }
+      },
+      {
+        "pais": "Guatemala",
+        "deslocamento": 6.07,
+        "grupo_1990": 3,
+        "grupo_2019": 2,
+        "maiores_variacoes_pp": {
+          "Doenças diarreicas": -12.2,
+          "Transtornos neonatais": -8.7,
+          "Câncer (neoplasias)": 7.9
+        }
+      }
+    ],
+    "grandes_grupos_mediana_global": {
+      "Doenças crônicas": {
+        "mediana_1990_pct": 63.9,
+        "mediana_2019_pct": 81.9
+      },
+      "Infecciosas/maternas/neonatais/nutricionais": {
+        "mediana_1990_pct": 25.6,
+        "mediana_2019_pct": 9.2
+      },
+      "Causas externas": {
+        "mediana_1990_pct": 6.4,
+        "mediana_2019_pct": 5.3
+      }
+    },
+    "paises_com_cronicas_acima_50pct": {
+      "1990": 112,
+      "2019": 133
+    },
+    "causas_que_mais_cairam_mediana_pp": {
+      "Transtornos neonatais": -2.57,
+      "Infecções respiratórias inferiores": -1.85,
+      "Doenças diarreicas": -1.64,
+      "Acidentes de trânsito": -0.58
+    },
+    "causas_que_mais_subiram_mediana_pp": {
+      "Câncer (neoplasias)": 4.69,
+      "Doenças cardiovasculares": 2.94,
+      "Diabetes": 1.13,
+      "Alzheimer e demências": 1.03
+    }
+  }
+}

@@ -1,0 +1,15 @@
+[project]
+name = "mineracao-mortalidade"
+version = "0.1.0"
+description = "Perfis globais de mortalidade: similaridade e outliers entre países (1990-2019) - Mineração de Dados com apoio de LLM"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.14.0",
+    "kagglehub>=1.0.3",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "orange3>=3.41.0",
+    "pandas>=3.1.1",
+    "python-dotenv>=1.2.4",
+]

@@ -1,0 +1,351 @@
+country,code,year,grupo
+Afghanistan,AFG,1990,3
+Afghanistan,AFG,2019,2
+Albania,ALB,1990,2
+Albania,ALB,2019,1
+Algeria,DZA,1990,2
+Algeria,DZA,2019,2
+Angola,AGO,1990,3
+Angola,AGO,2019,3
+Argentina,ARG,1990,2
+Argentina,ARG,2019,1
+Armenia,ARM,1990,2
+Armenia,ARM,2019,1
+Australia,AUS,1990,1
+Australia,AUS,2019,1
+Austria,AUT,1990,1
+Austria,AUT,2019,1
+Azerbaijan,AZE,1990,2
+Azerbaijan,AZE,2019,2
+Bahamas,BHS,1990,2
+Bahamas,BHS,2019,2
+Bahrain,BHR,1990,2
+Bahrain,BHR,2019,2
+Bangladesh,BGD,1990,3
+Bangladesh,BGD,2019,2
+Barbados,BRB,1990,2
+Barbados,BRB,2019,1
+Belarus,BLR,1990,1
+Belarus,BLR,2019,1
+Belgium,BEL,1990,1
+Belgium,BEL,2019,1
+Benin,BEN,1990,3
+Benin,BEN,2019,3
+Bhutan,BTN,1990,3
+Bhutan,BTN,2019,2
+Bolivia,BOL,1990,3
+Bolivia,BOL,2019,2
+Bosnia and Herzegovina,BIH,1990,1
+Bosnia and Herzegovina,BIH,2019,1
+Botswana,BWA,1990,3
+Botswana,BWA,2019,2
+Brazil,BRA,1990,2
+Brazil,BRA,2019,2
+Brunei,BRN,1990,2
+Brunei,BRN,2019,2
+Bulgaria,BGR,1990,1
+Bulgaria,BGR,2019,1
+Burkina Faso,BFA,1990,3
+Burkina Faso,BFA,2019,3
+Burundi,BDI,1990,3
+Burundi,BDI,2019,3
+Cambodia,KHM,1990,3
+Cambodia,KHM,2019,2
+Cameroon,CMR,1990,3
+Cameroon,CMR,2019,3
+Canada,CAN,1990,1
+Canada,CAN,2019,1
+Cape Verde,CPV,1990,3
+Cape Verde,CPV,2019,2
+Central African Republic,CAF,1990,3
+Central African Republic,CAF,2019,3
+Chad,TCD,1990,3
+Chad,TCD,2019,3
+Chile,CHL,1990,2
+Chile,CHL,2019,1
+China,CHN,1990,2
+China,CHN,2019,1
+Colombia,COL,1990,2
+Colombia,COL,2019,2
+Comoros,COM,1990,3
+Comoros,COM,2019,3
+Congo,COG,1990,3
+Congo,COG,2019,3
+Costa Rica,CRI,1990,2
+Costa Rica,CRI,2019,2
+Cote d'Ivoire,CIV,1990,3
+Cote d'Ivoire,CIV,2019,3
+Croatia,HRV,1990,1
+Croatia,HRV,2019,1
+Cuba,CUB,1990,1
+Cuba,CUB,2019,1
+Cyprus,CYP,1990,2
+Cyprus,CYP,2019,1
+Czechia,CZE,1990,1
+Czechia,CZE,2019,1
+Democratic Republic of Congo,COD,1990,3
+Democratic Republic of Congo,COD,2019,3
+Denmark,DNK,1990,1
+Denmark,DNK,2019,1
+Djibouti,DJI,1990,3
+Djibouti,DJI,2019,3
+Dominican Republic,DOM,1990,3
+Dominican Republic,DOM,2019,2
+Ecuador,ECU,1990,2
+Ecuador,ECU,2019,2
+Egypt,EGY,1990,2
+Egypt,EGY,2019,2
+El Salvador,SLV,1990,2
+El Salvador,SLV,2019,2
+Equatorial Guinea,GNQ,1990,3
+Equatorial Guinea,GNQ,2019,3
+Eritrea,ERI,1990,3
+Eritrea,ERI,2019,3
+Estonia,EST,1990,1
+Estonia,EST,2019,1
+Eswatini,SWZ,1990,3
+Eswatini,SWZ,2019,2
+Ethiopia,ETH,1990,3
+Ethiopia,ETH,2019,3
+Fiji,FJI,1990,2
+Fiji,FJI,2019,2
+Finland,FIN,1990,1
+Finland,FIN,2019,1
+France,FRA,1990,1
+France,FRA,2019,1
+Gabon,GAB,1990,3
+Gabon,GAB,2019,2
+Gambia,GMB,1990,3
+Gambia,GMB,2019,3
+Georgia,GEO,1990,2
+Georgia,GEO,2019,1
+Germany,DEU,1990,1
+Germany,DEU,2019,1
+Ghana,GHA,1990,3
+Ghana,GHA,2019,3
+Greece,GRC,1990,1
+Greece,GRC,2019,1
+Guatemala,GTM,1990,3
+Guatemala,GTM,2019,2
+Guinea,GIN,1990,3
+Guinea,GIN,2019,3
+Guinea-Bissau,GNB,1990,3
+Guinea-Bissau,GNB,2019,3
+Guyana,GUY,1990,2
+Guyana,GUY,2019,2
+Haiti,HTI,1990,3
+Haiti,HTI,2019,2
+Honduras,HND,1990,2
+Honduras,HND,2019,2
+Hungary,HUN,1990,1
+Hungary,HUN,2019,1
+Iceland,ISL,1990,1
+Iceland,ISL,2019,1
+India,IND,1990,3
+India,IND,2019,2
+Indonesia,IDN,1990,3
+Indonesia,IDN,2019,2
+Iran,IRN,1990,2
+Iran,IRN,2019,2
+Iraq,IRQ,1990,2
+Iraq,IRQ,2019,2
+Ireland,IRL,1990,1
+Ireland,IRL,2019,1
+Israel,ISR,1990,1
+Israel,ISR,2019,1
+Italy,ITA,1990,1
+Italy,ITA,2019,1
+Jamaica,JAM,1990,2
+Jamaica,JAM,2019,1
+Japan,JPN,1990,1
+Japan,JPN,2019,1
+Jordan,JOR,1990,2
+Jordan,JOR,2019,2
+Kazakhstan,KAZ,1990,2
+Kazakhstan,KAZ,2019,1
+Kenya,KEN,1990,3
+Kenya,KEN,2019,3
+Kuwait,KWT,1990,2
+Kuwait,KWT,2019,1
+Kyrgyzstan,KGZ,1990,2
+Kyrgyzstan,KGZ,2019,2
+Laos,LAO,1990,3
+Laos,LAO,2019,2
+Latvia,LVA,1990,1
+Latvia,LVA,2019,1
+Lebanon,LBN,1990,2
+Lebanon,LBN,2019,1
+Lesotho,LSO,1990,3
+Lesotho,LSO,2019,3
+Liberia,LBR,1990,3
+Liberia,LBR,2019,3
+Libya,LBY,1990,2
+Libya,LBY,2019,2
+Lithuania,LTU,1990,1
+Lithuania,LTU,2019,1
+Luxembourg,LUX,1990,1
+Luxembourg,LUX,2019,1
+Madagascar,MDG,1990,3
+Madagascar,MDG,2019,3
+Malawi,MWI,1990,3
+Malawi,MWI,2019,3
+Malaysia,MYS,1990,2
+Malaysia,MYS,2019,2
+Maldives,MDV,1990,2
+Maldives,MDV,2019,2
+Mali,MLI,1990,3
+Mali,MLI,2019,3
+Malta,MLT,1990,1
+Malta,MLT,2019,1
+Mauritania,MRT,1990,3
+Mauritania,MRT,2019,3
+Mauritius,MUS,1990,2
+Mauritius,MUS,2019,2
+Mexico,MEX,1990,2
+Mexico,MEX,2019,2
+Moldova,MDA,1990,2
+Moldova,MDA,2019,1
+Mongolia,MNG,1990,2
+Mongolia,MNG,2019,2
+Montenegro,MNE,1990,1
+Montenegro,MNE,2019,1
+Morocco,MAR,1990,3
+Morocco,MAR,2019,2
+Mozambique,MOZ,1990,3
+Mozambique,MOZ,2019,3
+Myanmar,MMR,1990,3
+Myanmar,MMR,2019,2
+Namibia,NAM,1990,3
+Namibia,NAM,2019,2
+Nepal,NPL,1990,3
+Nepal,NPL,2019,2
+Netherlands,NLD,1990,1
+Netherlands,NLD,2019,1
+New Zealand,NZL,1990,1
+New Zealand,NZL,2019,1
+Nicaragua,NIC,1990,3
+Nicaragua,NIC,2019,2
+Niger,NER,1990,3
+Niger,NER,2019,3
+Nigeria,NGA,1990,3
+Nigeria,NGA,2019,3
+North Korea,PRK,1990,2
+North Korea,PRK,2019,1
+North Macedonia,MKD,1990,1
+North Macedonia,MKD,2019,1
+Norway,NOR,1990,1
+Norway,NOR,2019,1
+Oman,OMN,1990,2
+Oman,OMN,2019,2
+Pakistan,PAK,1990,3
+Pakistan,PAK,2019,2
+Palestine,PSE,1990,2
+Palestine,PSE,2019,2
+Panama,PAN,1990,2
+Panama,PAN,2019,2
+Papua New Guinea,PNG,1990,3
+Papua New Guinea,PNG,2019,2
+Paraguay,PRY,1990,2
+Paraguay,PRY,2019,2
+Peru,PER,1990,3
+Peru,PER,2019,2
+Philippines,PHL,1990,2
+Philippines,PHL,2019,2
+Poland,POL,1990,1
+Poland,POL,2019,1
+Portugal,PRT,1990,1
+Portugal,PRT,2019,1
+Puerto Rico,PRI,1990,2
+Puerto Rico,PRI,2019,1
+Qatar,QAT,1990,2
+Qatar,QAT,2019,2
+Romania,ROU,1990,1
+Romania,ROU,2019,1
+Russia,RUS,1990,1
+Russia,RUS,2019,1
+Rwanda,RWA,1990,3
+Rwanda,RWA,2019,3
+Saudi Arabia,SAU,1990,2
+Saudi Arabia,SAU,2019,2
+Senegal,SEN,1990,3
+Senegal,SEN,2019,3
+Serbia,SRB,1990,1
+Serbia,SRB,2019,1
+Sierra Leone,SLE,1990,3
+Sierra Leone,SLE,2019,3
+Singapore,SGP,1990,1
+Singapore,SGP,2019,1
+Slovakia,SVK,1990,1
+Slovakia,SVK,2019,1
+Slovenia,SVN,1990,1
+Slovenia,SVN,2019,1
+Solomon Islands,SLB,1990,2
+Solomon Islands,SLB,2019,2
+Somalia,SOM,1990,3
+Somalia,SOM,2019,3
+South Africa,ZAF,1990,2
+South Africa,ZAF,2019,2
+South Korea,KOR,1990,2
+South Korea,KOR,2019,1
+South Sudan,SSD,1990,3
+South Sudan,SSD,2019,3
+Spain,ESP,1990,1
+Spain,ESP,2019,1
+Sri Lanka,LKA,1990,2
+Sri Lanka,LKA,2019,2
+Sudan,SDN,1990,3
+Sudan,SDN,2019,2
+Suriname,SUR,1990,2
+Suriname,SUR,2019,2
+Sweden,SWE,1990,1
+Sweden,SWE,2019,1
+Switzerland,CHE,1990,1
+Switzerland,CHE,2019,1
+Syria,SYR,1990,2
+Syria,SYR,2019,1
+Taiwan,TWN,1990,2
+Taiwan,TWN,2019,1
+Tajikistan,TJK,1990,3
+Tajikistan,TJK,2019,2
+Tanzania,TZA,1990,3
+Tanzania,TZA,2019,3
+Thailand,THA,1990,2
+Thailand,THA,2019,2
+Timor,TLS,1990,3
+Timor,TLS,2019,2
+Togo,TGO,1990,3
+Togo,TGO,2019,3
+Trinidad and Tobago,TTO,1990,2
+Trinidad and Tobago,TTO,2019,2
+Tunisia,TUN,1990,2
+Tunisia,TUN,2019,1
+Turkey,TUR,1990,2
+Turkey,TUR,2019,1
+Turkmenistan,TKM,1990,2
+Turkmenistan,TKM,2019,2
+Uganda,UGA,1990,3
+Uganda,UGA,2019,3
+Ukraine,UKR,1990,1
+Ukraine,UKR,2019,1
+United Arab Emirates,ARE,1990,2
+United Arab Emirates,ARE,2019,2
+United Kingdom,GBR,1990,1
+United Kingdom,GBR,2019,1
+United States,USA,1990,1
+United States,USA,2019,1
+Uruguay,URY,1990,1
+Uruguay,URY,2019,1
+Uzbekistan,UZB,1990,2
+Uzbekistan,UZB,2019,2
+Vanuatu,VUT,1990,2
+Vanuatu,VUT,2019,2
+Venezuela,VEN,1990,2
+Venezuela,VEN,2019,2
+Vietnam,VNM,1990,2
+Vietnam,VNM,2019,2
+Yemen,YEM,1990,3
+Yemen,YEM,2019,2
+Zambia,ZMB,1990,3
+Zambia,ZMB,2019,3
+Zimbabwe,ZWE,1990,3
+Zimbabwe,ZWE,2019,3

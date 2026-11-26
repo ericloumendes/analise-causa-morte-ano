@@ -1,0 +1,47 @@
+pais,causa,z,participacao_pct,mediana_global_pct
+Afghanistan,conflict_and_terrorism,7.133395643943825,11.23,0.0
+Yemen,conflict_and_terrorism,6.107119050632273,8.35,0.0
+Syria,conflict_and_terrorism,6.100537034308806,8.33,0.0
+Mali,nutritional_deficiency,4.795911390597565,8.54,0.28
+Nepal,chronic_respiratory_diseases,4.692295663587744,22.01,3.77
+Fiji,diabetes_mellitus,4.516782681694063,24.16,2.8
+Saudi Arabia,road_injuries,4.496731982274295,18.13,2.08
+Qatar,road_injuries,4.442407393446062,17.84,2.08
+Oman,road_injuries,4.369486806642922,17.46,2.08
+Egypt,chronic_liver_diseases,4.028888356644786,10.36,2.37
+South Korea,self_harm,3.916635591816843,4.64,1.18
+Libya,conflict_and_terrorism,3.783621839660153,3.4,0.0
+Solomon Islands,drowning,3.702076792542734,2.1,0.34
+Belarus,alcohol_use_disorders,3.6982776477617443,2.46,0.15
+Papua New Guinea,fire_heat_hot_substance,3.690303198550336,1.14,0.23
+United Arab Emirates,road_injuries,3.688535572046698,14.12,2.08
+Lesotho,hiv/aids,3.61194194258585,33.95,0.53
+El Salvador,interpersonal_violence,3.5863779706309105,7.68,0.55
+Mongolia,alcohol_use_disorders,3.5287163997981272,2.31,0.15
+Mauritius,diabetes_mellitus,3.5269045915208106,17.96,2.8
+Nicaragua,chronic_kidney_disease,3.519881002331566,11.97,2.53
+Mauritius,chronic_kidney_disease,3.5063327155144415,11.92,2.53
+Colombia,interpersonal_violence,3.441969276450402,7.26,0.55
+Bahrain,diabetes_mellitus,3.4365821643682604,17.44,2.8
+Chad,diarrheal_diseases,3.4063718871244535,21.87,0.64
+El Salvador,alcohol_use_disorders,3.4059413358662027,2.2,0.15
+Egypt,digestive_diseases,3.362094277997934,11.45,4.62
+Eswatini,hiv/aids,3.3168211647613157,29.67,0.53
+Equatorial Guinea,hiv/aids,3.3133952521950127,29.62,0.53
+Niger,meningitis,3.299709173151498,4.53,0.15
+Guatemala,interpersonal_violence,3.2822608418902974,6.81,0.55
+Somalia,nutritional_deficiency,3.279887913017374,4.83,0.28
+South Africa,hiv/aids,3.2381245022052365,28.58,0.53
+Trinidad and Tobago,diabetes_mellitus,3.22646318477308,16.26,2.8
+Guyana,self_harm,3.1939874601014604,3.86,1.18
+Honduras,digestive_diseases,3.1840129553112977,11.02,4.62
+Honduras,interpersonal_violence,3.154188480890644,6.46,0.55
+Cambodia,digestive_diseases,3.1535960664724576,10.95,4.62
+Botswana,hiv/aids,3.140442590679383,27.25,0.53
+Mozambique,hiv/aids,3.122629890066915,27.01,0.53
+Bhutan,chronic_respiratory_diseases,3.0871190675525915,14.29,3.77
+Guatemala,alcohol_use_disorders,3.058679250865853,1.92,0.15
+Japan,alzheimer's_diesease,3.043341964558972,12.05,2.23
+El Salvador,chronic_kidney_disease,3.026907034715544,10.3,2.53
+Sierra Leone,malaria,3.019732932118576,18.64,0.0
+Venezuela,interpersonal_violence,3.0002338377760416,6.05,0.55
